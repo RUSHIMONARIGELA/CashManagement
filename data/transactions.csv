@@ -1,0 +1,8 @@
+accountNo,transCode,transPrefix,amount,reversalCode,punchedBy,description,transactionDate,priority,sourceProgram,isAllNines,isEndOfFile
+123456789,1301,13,1000.00,0,BR001,Sample deposit,20260503,1,TEST,false,false
+123456789,1402,14,50.00,0,BR001,Service charge,20260504,2,TEST,false,false
+987654321,BAD,13,200.00,0,BR002,Interest credit,20260503,1,TEST,false,false
+987654321,1405,14,100.00,0,BR002,Debit order,20260504,2,TEST,false,false
+555666777,1310,13,300.00,0,BR003,Credit entry,20260503,1,TEST,false,false
+555666777,1435,14,150.00,0,BR003,Cash withdrawal,20260504,2,TEST,false,false
+111222333,1305,13,400.00,0,BR004,Another deposit,20260503,1,TEST,false,false
